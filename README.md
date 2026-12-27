@@ -7,6 +7,8 @@ feel free to use this repo as a reference however please do keep in mind that co
 
 Additional Notes: I will make an effort to include images and detailed descriptions at some point in time
 
+**Relevant Images / GIFs are located within each directory**
+
 ---
 
 **SPI packet delivery (6_SPI_XXX)**
